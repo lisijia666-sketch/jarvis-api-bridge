@@ -1,0 +1,16 @@
+# API keys and local config that may contain a key
+key.txt
+config.json
+upstream.txt
+
+# Build outputs. Source and the launcher batch file are what this repo publishes.
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+*.tlog
+*.log

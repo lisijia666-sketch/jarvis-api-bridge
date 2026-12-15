@@ -1,0 +1,8 @@
+{
+  "upstream": "https://example.com/v1/responses",
+  "models": ["gpt-6.1-sol", "gpt-6-astra", "gpt-6.3-astra"],
+  "key_env": "JARVIS_API_KEY",
+  "port": 8765,
+  "host": "127.0.0.1",
+  "default_model": "gpt-6.1-sol"
+}

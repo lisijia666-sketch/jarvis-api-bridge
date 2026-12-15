@@ -1,0 +1,30 @@
+#include <windows.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "xblack\0"
+            VALUE "FileDescription", "Jarvis API Bridge\0"
+            VALUE "FileVersion", "1.0.0.0\0"
+            VALUE "InternalName", "JarvisBridge\0"
+            VALUE "LegalCopyright", "Copyright (C) xblack\0"
+            VALUE "OriginalFilename", "Jarvis代理-可配置.exe\0"
+            VALUE "ProductName", "xblack API Bridge\0"
+            VALUE "ProductVersion", "1.0.0.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
